@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Luan Lira: Engenharia Elétrica, manutenção, análise de dados, automação e inteligência artificial.">
+    <meta name="theme-color" content="#0a1120">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <title>Luan Lira | Engenharia Elétrica</title>
     <link rel="stylesheet" href="styles.css">
 
 </head>
 
 <body class="main-bg">
+    <a class="skip-link" href="#intro-text">Pular para o conteúdo</a>
     <aside class="menu">
         <section class="main-content menu-content">
             <h1>
                <a href="#">Luan Lira</a>
             </h1>
 
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul>
                     <li><a href="#intro-text">Sobre Mim</a></li>
                     <li><a href="#projects">Projetos em Destaque</a></li>
@@ -28,6 +34,7 @@
 
     <div class="menu-spacing"></div>
 
+    <main>
     <section id="intro-text" class="intro main-bg section"> 
     <div class="main-content intro-content">
         
@@ -63,7 +70,7 @@
     <div class="projects-grid">
 
       <div class="project-card">
-        <img src="project1.png" class="img-bottom" alt="Redutora do Teleférico da Providência">
+        <img src="project1.png" class="img-bottom" alt="Redutora do Teleférico da Providência" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Manutenção preditiva no Teleférico da Providência</h3>
           <p>Análise de vibração e de óleo da redutora e de outros equipamentos críticos, com relatórios técnicos que apoiam as decisões de manutenção.</p>
@@ -72,16 +79,16 @@
       </div>
 
       <div class="project-card">
-        <img src="project5.jpeg" alt="Dashboards e análise de dados">
+        <img src="project5.jpeg" alt="Dashboards e análise de dados" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Análise de dados e dashboards</h3>
-          <p>Dashboards e indicadores em Excel e Power BI para acompanhar a operação, e automação com fórmulas que consolida as listas de peças das 9 torres.</p>
+          <p>Dashboards e indicadores em Excel e Power BI para acompanhar a operação, e automação com fórmulas que consolidam as listas de peças das 9 torres.</p>
           <div class="project-tags"><span>Excel</span><span>Power BI</span><span>Indicadores</span></div>
         </div>
       </div>
 
       <div class="project-card">
-        <img src="tela.png" alt="Classificador de resenhas com IA">
+        <img src="tela.png" alt="Classificador de resenhas com IA" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Classificador de resenhas com IA local</h3>
           <p>Projeto em Python que classifica automaticamente resenhas de aplicativos usando um modelo de linguagem local (LM Studio), desenvolvido na formação em IA aplicada.</p>
@@ -90,7 +97,7 @@
       </div>
 
       <div class="project-card">
-        <img src="project2.jpeg" alt="Projeto sinalização de heliponto">
+        <img src="project2.jpeg" alt="Projeto sinalização de heliponto" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Projeto sinalização de heliponto</h3>
           <p>Coordenação de equipe, cronograma e custos em projeto de sinalização de heliponto, com foco nas exigências da ANAC.</p>
@@ -99,7 +106,7 @@
       </div>
 
       <div class="project-card">
-        <img src="project3.jpeg" alt="Escavações para troca de tubulações">
+        <img src="project3.jpeg" alt="Escavações para troca de tubulações" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Escavações para troca de tubulações</h3>
           <p>Fiscalização da instalação de macromedidor de alta vazão e válvula borboleta para controle de vazão, com relatórios técnicos e medições.</p>
@@ -108,7 +115,7 @@
       </div>
 
       <div class="project-card">
-        <img src="project4.jpeg" alt="Usina solar fotovoltaica">
+        <img src="project4.jpeg" alt="Usina solar fotovoltaica" loading="lazy" decoding="async">
         <div class="project-content">
           <h3>Usina solar fotovoltaica</h3>
           <p>Comissionamento, vistorias técnicas e monitoramento de sistemas fotovoltaicos.</p>
@@ -259,6 +266,7 @@
 
   </div>
 </section>
+    </main>
 
 <footer class="footer">
   <div class="main-content footer-content">
@@ -268,11 +276,11 @@
       <p>Engenharia Elétrica | Dados, automação e IA aplicada</p>
     </div>
 
-    <div class="footer-right">
+    <nav class="footer-right" aria-label="Links de contato">
       <a href="https://linkedin.com/in/luan-rodriguees/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="mailto:rodriguesslira@gmail.com">Email</a>
       <a href="tel:+5521981341784">📞 (21) 98134-1784</a>
-    </div>
+    </nav>
 
   </div>
 </footer>
